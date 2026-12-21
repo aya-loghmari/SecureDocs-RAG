@@ -9,6 +9,12 @@ def run_evaluation():
 
     test_cases = [
         {
+            "id": "T1",
+            "question": "What is Broken Object Level Authorization (BOLA) in API security?",
+            "expected_sources": True,
+            "description": "Explicit question about API security"
+        },
+        {
             "id": "T2",
             "question": "How should an application securely store user passwords?",
             "expected_sources": True,
